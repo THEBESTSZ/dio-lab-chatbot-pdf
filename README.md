@@ -25,13 +25,13 @@ Para validar o modelo, o seguinte recorte do artigo foi injetado via Prompt de S
 
 ## 📸 Evidências Práticas
 
-### 1. Injeção de Contexto (System Prompt)
-*Nesta etapa, o texto do artigo acadêmico e a trava de segurança ("guardrail") foram configurados nas instruções do modelo para limitar o seu escopo de resposta.*
-![Configuração do Contexto](1.png)
-
-### 2. Validação e Respostas (Chat)
+### 1. Validação e Respostas (Chat)
 *O assistente processando o contexto injetado e extraindo as informações solicitadas pelo usuário de forma precisa, validando a técnica de In-Context Learning.*
-![Respostas no Chat](2.png)
+![Respostas no Chat](1.png)
+
+### 2. Injeção de Contexto (System Prompt)
+*Nesta etapa, o texto do artigo acadêmico e a trava de segurança ("guardrail") foram configurados nas instruções do modelo para limitar o seu escopo de resposta.*
+![Configuração do Contexto](2.png)
 
 ## 🚀 Insights e Aprendizados
 * **Flexibilidade na Nuvem:** O ecossistema de nuvem exige adaptabilidade. Quando um recurso bloqueia por política, explorar soluções como Small Language Models (SLMs) garante a continuidade da aplicação.
